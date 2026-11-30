@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f9e9f4" />
+
+  <title>A Little Universe for Priyanshi ✨</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="sky" aria-hidden="true">
+    <span class="star s1">✦</span>
+    <span class="star s2">✧</span>
+    <span class="star s3">✦</span>
+    <span class="star s4">✧</span>
+    <span class="star s5">✦</span>
+    <span class="star s6">✧</span>
+
+    <span class="cloud cloud-one"></span>
+    <span class="cloud cloud-two"></span>
+  </div>
+
+
+  <main>
+
+    <!-- ================= WELCOME SCREEN ================= -->
+
+    <section class="screen hero active" id="welcome">
+
+      <div class="hero-orbit">
+        ✧ &nbsp; with lots of love &nbsp; ✧
+      </div>
+
+      <div class="moon">☾</div>
+
+      <p class="eyebrow">
+        to the girl who makes life brighter
+      </p>
+
+      <h1>Dear <span>Priyanshi</span>,</h1>
+
+      <p class="lead">
+        A small gift for your special day.
+      </p>
+
+      <button class="primary-btn" id="enterBtn">
+        Come in <span>♡</span>
+      </button>
+
+      <p class="tiny-note">
+        best experienced with a little bit of wonder
+      </p>
+
+      <div class="scroll-hint">
+        ✧ &nbsp; your little adventure awaits &nbsp; ✧
+      </div>
+
+    </section>
+
+
+    <!-- ================= BIRTHDAY SCREEN ================= -->
+
+    <section class="screen" id="birthday">
+
+      <div class="section-wrap birthday-wrap">
+
+        <p class="eyebrow">
+          the day the world got a little brighter
+        </p>
+
+        <h2>
+          Happiest Birthday,<br>
+          <em>Priyanshi!</em>
+        </h2>
+
+        <p class="lead">
+          Today is all about you. So take a deep breath,
+          make a wish, and let the magic begin.
+        </p>
+
+        <div class="cake-stage">
+
+          <div class="cake-sparkle">✧</div>
+
+          <div class="candle-row">
+            <button class="candle" aria-label="Blow out candle 1"><i></i></button>
+            <button class="candle" aria-label="Blow out candle 2"><i></i></button>
+            <button class="candle" aria-label="Blow out candle 3"><i></i></button>
+          </div>
+
+          <div class="cake-top"></div>
+
+          <div class="cake-body">
+            <span>♡</span>
+            <span>♡</span>
+            <span>♡</span>
+          </div>
+
+          <div class="cake-plate"></div>
+
+        </div>
+
+        <p class="hint" id="candleHint">
+          Tap each little flame to make your wish ✨
+        </p>
+
+        <p class="wish-message hidden" id="wishMessage">
+          May every lovely thing find its way to you. 💗
+        </p>
+
+        <button class="primary-btn next-btn" data-next="garden">
+          Explore your little universe <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= GARDEN SCREEN ================= -->
+
+    <section class="screen" id="garden">
+
+      <div class="section-wrap">
+
+        <p class="eyebrow">
+          a garden of little reminders
+        </p>
+
+        <h2>
+          Things I hope<br>
+          <em>you never forget</em>
+        </h2>
+
+        <p class="lead">
+          Pick a flower. Each one has a tiny reminder for you.
+        </p>
+
+        <div class="flower-grid">
+
+          <button class="flower-card"
+            data-message="Bhai, You're the best and the strongest person ik.Ik you can do anything and everything.">
+            🌷<small>little reminder 01</small>
+          </button>
+
+          <button class="flower-card"
+            data-message="You deserve the same kindness and love you so freely give everyone else.">
+            🌼<small>little reminder 02</small>
+          </button>
+
+          <button class="flower-card"
+            data-message="you're my inspiration bbg.">
+            🌸<small>little reminder 03</small>
+          </button>
+
+          <button class="flower-card"
+            data-message="Never change who you are for anyone.">
+            🪻<small>little reminder 04</small>
+          </button>
+
+        </div>
+
+        <div class="message-note" id="flowerMessage" aria-live="polite">
+          Your little note will appear here ♡
+        </div>
+
+        <button class="primary-btn next-btn" data-next="memories">
+          A few memories <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= MEMORIES SCREEN ================= -->
+
+    <section class="screen" id="memories">
+
+      <div class="section-wrap">
+
+        <p class="eyebrow">
+          a tiny museum of us
+        </p>
+
+        <h2>
+          Little moments,<br>
+          <em>big feelings</em>
+        </h2>
+
+        <p class="lead">
+          A few of my favourite frames, from tiny you to today.
+        </p>
+
+        <div class="polaroid-grid">
+
+          <figure class="polaroid tilt-left">
+            <div class="photo-placeholder photo-one">
+              <img src="photos/photo1.jpg" alt="Us together, photo one" style="object-position:50% 30%">
+            </div>
+            <figcaption>us forever</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-right">
+            <div class="photo-placeholder photo-two">
+              <img src="photos/photo2.jpg" alt="Priyanshi smiling" style="object-position:50% 30%">
+            </div>
+            <figcaption>kuchupuchu</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-right">
+            <div class="photo-placeholder photo-three">
+              <img src="photos/photo3.jpg" alt="A silly, happy moment" style="object-position:50% 25%">
+            </div>
+            <figcaption>my godi partner</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-left">
+            <div class="photo-placeholder photo-four">
+              <img src="photos/photo4.jpg" alt="Little Priyanshi laughing" style="object-position:45% 40%">
+            </div>
+            <figcaption>cutest baby</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-left">
+            <div class="photo-placeholder photo-four">
+              <img src="photos/photo5.jpeg" alt="Our memory" style="object-position:45% 40%">
+            </div>
+            <figcaption>bestie forever</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-right">
+            <div class="photo-placeholder photo-four">
+              <img src="photos/twining.jpeg" alt="Our twinning picture" style="object-position:45% 40%">
+            </div>
+            <figcaption>twinning always</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-left">
+            <div class="photo-placeholder photo-four">
+              <img src="photos/photo7.jpeg" alt="Our memory" style="object-position:45% 40%">
+            </div>
+            <figcaption>my muscle mommy</figcaption>
+          </figure>
+
+          <figure class="polaroid tilt-right">
+            <div class="photo-placeholder photo-four">
+              <img src="photos/photo8.jpeg" alt="Our memory" style="object-position:45% 40%">
+            </div>
+            <figcaption>my muse</figcaption>
+          </figure>
+
+        </div>
+
+        <button class="primary-btn next-btn" data-next="letters">
+          Something from my heart <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= SCRAPBOOK SCREEN ================= -->
+
+    <section class="screen" id="scrapbook">
+
+      <div class="section-wrap">
+
+        <p class="eyebrow">
+          pressed flowers & polaroid memories
+        </p>
+
+        <h2>
+          Our little<br>
+          <em>scrapbook</em>
+        </h2>
+
+        <p class="lead">
+          A few pages from our story. Tap a page to turn it over,
+          and add your own photos before sharing.
+        </p>
+
+        <div class="scrapbook">
+
+          <div class="scrapbook-binding">
+            <span>♡</span>
+          </div>
+
+          <div class="scrapbook-pages">
+
+            <button class="scrap-page page-a"
+              data-front="The day we met ✿"
+              data-back="Some people just make life feel a little more like home. So glad I found you.">
+
+              <span class="tape"></span>
+              <span class="page-doodle">✿</span>
+              <strong>The day we met</strong>
+              <small>tap to turn page</small>
+
+            </button>
+
+            <button class="scrap-page page-b"
+              data-front="Our silly moments ☁"
+              data-back="The random laughs, the nonsense, the conversations that go nowhere and somehow mean everything.">
+
+              <span class="tape"></span>
+              <span class="page-doodle">☁</span>
+              <strong>Our silly moments</strong>
+              <small>tap to turn page</small>
+
+            </button>
+
+            <button class="scrap-page page-c"
+              data-front="More memories ahead ♡"
+              data-back="This scrapbook is nowhere near full. We still have a million memories to make.">
+
+              <span class="tape"></span>
+              <span class="page-doodle">♡</span>
+              <strong>More memories ahead</strong>
+              <small>tap to turn page</small>
+
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <!-- PHOTO UPLOAD -->
+
+        <div class="upload-area">
+
+          <label class="upload-btn" for="scrapPhoto">
+            ＋ Add a photo to the scrapbook
+          </label>
+
+          <input
+            id="scrapPhoto"
+            type="file"
+            accept="image/*"
+            hidden
+          >
+
+          <div class="uploaded-photo hidden" id="uploadedPhotoWrap">
+
+            <img id="uploadedPhoto" alt="Your scrapbook photo">
+
+            <button
+              id="removePhoto"
+              class="remove-photo"
+              aria-label="Remove photo"
+              type="button"
+            >×</button>
+
+          </div>
+
+          <p class="tiny-note">
+            Photo preview is local to this browser.
+            Add the image file to your website folder before publishing
+            if you want Priyanshi to see it.
+          </p>
+
+        </div>
+
+
+        <!-- SINGLE MP3 VOICE PLAYER -->
+
+        <div class="voice-note">
+
+          <div class="voice-icon">♫</div>
+
+          <div class="voice-copy">
+            <strong>A little voice note</strong>
+            <span>A tiny hello, just for you.</span>
+          </div>
+
+          <audio id="voiceAudio" preload="metadata">
+            <source src="./bdy%20song/bdy%20song.mp3" type="audio/mpeg">
+          </audio>
+
+          <button
+            id="voicePlay"
+            class="voice-play"
+            type="button"
+            aria-label="Play voice note"
+          >▶</button>
+
+          <div class="voice-progress">
+            <span id="voiceProgress"></span>
+          </div>
+
+          <span class="voice-time" id="voiceTime">00:00</span>
+
+        </div>
+
+        <p class="tiny-note">
+          A little song, saved just for you ♡
+        </p>
+
+        <button class="primary-btn next-btn" data-next="letters">
+          A little letter <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= LETTER SCREEN ================= -->
+
+    <section class="screen" id="letters">
+
+      <div class="section-wrap letter-wrap">
+
+        <p class="eyebrow">
+          sealed with approximately a million hugs
+        </p>
+
+        <h2>
+          A little letter<br>
+          <em>for you</em>
+        </h2>
+
+        <p class="lead">
+          Tap the envelope whenever you're ready.
+        </p>
+
+        <button class="envelope" id="openLetter" aria-label="Open your letter">
+
+          <span class="envelope-flap"></span>
+          <span class="letter-heart">♡</span>
+          <span class="envelope-label">for Priyanshi</span>
+
+        </button>
+
+
+        <!-- COMPLETE LETTER -->
+
+        <article class="letter hidden" id="letterContent">
+
+          <p class="script">My dearest Priyanshi,</p>
+
+          <p>
+            Happyyy birthdayyyy Priyanshiiii!!! Wohhh, wishing you againnn hahaha.
+            I hope your day is as beautiful, chaotic, crazy and special as you are.
+            I genuinely don't know where to start because there is just SO MUCH to say about us.
+          </p>
+
+          <p>
+            From Babita Ma’am and our first heartbreak era to all the random rants,
+            endless conversations and Sandeep Maheshwari-level gyaan sessions 😭
+            I swear, our conversations deserve a separate podcast. The amount of nonsense
+            we talk about and the way we somehow turn every little thing into a whole
+            discussion is honestly unmatched.
+          </p>
+
+          <p>
+            And those DAM tours, our twinning moments, mall visits, trying out random
+            things, and all those little adventures. Every time I think about them,
+            I end up smiling. Even the moments when we were just roaming around,
+            laughing at absolutely nothing, became memories I wouldn't trade for anything.
+          </p>
+
+          <p>
+            Also, the mall creeps deserve a special mention because WHY ARE WE ALWAYS
+            COLLECTING SUCH STORIES 😭😭 Some experiences are just too funny to explain
+            to anyone else. It's the kind of stuff that only we would understand.
+          </p>
+
+          <p>
+            And our pending trip??? HELLOOO. We still have so many places to go,
+            so many pictures to click and so many memories to make. I am holding you
+            accountable for all those plans, okay???
+          </p>
+
+          <p>
+            I love how we can be our absolute weirdest selves around each other.
+            The cuddling, cooking, baking, random pictures, gande photos, and all
+            those silly little things that might look ordinary to someone else
+            but mean so much to us.
+          </p>
+
+          <p>
+            I hope you know that you can always rant to me, tell me the most random
+            things, complain about life, or just exist without having to explain yourself.
+            You never have to pretend to be okay around me. I'll listen to your endless
+            stories, even when they make absolutely no sense hahaha.
+          </p>
+
+          <p>
+            And please, never stop being YOU. Keep smiling, keep laughing, keep being
+            your crazy self and keep doing all the things that make you happy.
+            You deserve all the love, happiness, success and beautiful things
+            this world has to offer.
+          </p>
+
+          <p>
+            I genuinely hope this new year of your life brings you everything you've
+            been wishing for. May you achieve all your dreams, meet the right people,
+            experience the best adventures and have a million reasons to smile.
+          </p>
+
+          <p>
+            I am so grateful for all the memories we've made and all the ones we are
+            yet to make. Thank you for being a part of my life, for listening to my
+            rants, for tolerating my nonsense and for making even the most ordinary
+            days feel special.
+          </p>
+
+          <p>
+            And lastly, I hope you never get tired of my texts because I will keep
+            waiting for yours too. Hehe. Here's to more pictures, more gossip,
+            more adventures, more hugs, more food dates and a lifetime supply
+            of our nonsense.
+          </p>
+
+          <p>
+            LOVE U SO SO SO MUCHHHH. Happy Birthday once again, my favourite human.
+            Now come here and give me the biggest hug. 🫂💗
+          </p>
+
+          <p class="script signoff">
+            Your Anjali 💗
+          </p>
+
+        </article>
+
+        <button class="primary-btn next-btn" data-next="finale">
+          One last thing... <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ================= FINALE SCREEN ================= -->
+
+    <section class="screen finale" id="finale">
+
+      <div class="finale-stars">
+        ✦　✧　♡　✧　✦
+      </div>
+
+      <p class="eyebrow">
+        officially certified
+      </p>
+
+      <h2>
+        World's Most<br>
+        <em>Wonderful Human</em>
+      </h2>
+
+      <div class="certificate">
+
+        <div class="cert-flower">✿</div>
+
+        <p class="cert-small">
+          THIS CERTIFICATE IS PROUDLY PRESENTED TO
+        </p>
+
+        <h3>Priyanshi</h3>
+
+        <p>
+          For being the loveliest, sweetest, most loyal and cutest person I know.
+          For having the purest heart, spreading happiness wherever you go,
+          and being an absolute blessing in my life.
+          Never stop being the precious human you are.💗
+        </p>
+
+        <div class="cert-stamp">
+          100%<br>LOVED
+        </div>
+
+        <p class="cert-footer">
+          Officially certified as my favourite human, forever & always ✧
+        </p>
+
+      </div>
+
+      <p class="final-line">
+        Here's to you, today and every day. Happy Birthday! 💗
+      </p>
+
+      <button class="primary-btn" id="confettiBtn">
+        Celebrate again! ✨
+      </button>
+
+      <button class="text-btn" id="restartBtn">
+        ↶ Start the little adventure again
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= PROGRESS NAVIGATION ================= -->
+
+  <nav class="progress-nav" aria-label="Website sections">
+
+    <button class="dot active" data-screen="welcome" aria-label="Welcome"></button>
+    <button class="dot" data-screen="birthday" aria-label="Birthday"></button>
+    <button class="dot" data-screen="garden" aria-label="Garden"></button>
+    <button class="dot" data-screen="memories" aria-label="Memories"></button>
+    <button class="dot" data-screen="scrapbook" aria-label="Scrapbook"></button>
+    <button class="dot" data-screen="letters" aria-label="Letter"></button>
+    <button class="dot" data-screen="finale" aria-label="Final surprise"></button>
+
+  </nav>
+
+
+  <!-- ================= TOAST ================= -->
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+  <!-- ================= CONFETTI ================= -->
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script src="script.js"></script>
+
+</body>
+</html>
